@@ -1,0 +1,4 @@
+#EXTM3U
+
+#EXT-X-STREAM-INF:BANDWIDTH=2500000,RESOLUTION=1080×1920
+http://tkiptv.net/play/live.php?mac=00:1A:79:A2:F8:7F&stream=466125&extension=m3u8
